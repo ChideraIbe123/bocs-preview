@@ -757,3 +757,5 @@ video.hx__bg { animation: none; }
 .letter__sign b { font-weight: 700; font-size: 1.15rem; }
 .hx::before { background: radial-gradient(ellipse 60% 55% at 50% 50%, rgba(10, 13, 16, .46), rgba(10, 13, 16, .26) 100%); }
 .hx h1, .hx__sub { text-shadow: 0 2px 24px rgba(0, 0, 0, .55), 0 1px 3px rgba(0, 0, 0, .4); }
+.hx::before { background: radial-gradient(ellipse 52% 48% at 50% 46%, rgba(10, 13, 16, .56), rgba(10, 13, 16, .22) 100%); }
+.hx__sub { font-weight: 500; color: #fff; }
