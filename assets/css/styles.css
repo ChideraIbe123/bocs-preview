@@ -755,3 +755,5 @@ video.hx__bg { animation: none; }
 .letter__paper .label { font-family: "Nunito", sans-serif; font-weight: 700; }
 .letter__sign, .letter__sign b { font-family: "Nunito", "Segoe UI", system-ui, sans-serif; }
 .letter__sign b { font-weight: 700; font-size: 1.15rem; }
+.hx::before { background: radial-gradient(ellipse 60% 55% at 50% 50%, rgba(10, 13, 16, .46), rgba(10, 13, 16, .26) 100%); }
+.hx h1, .hx__sub { text-shadow: 0 2px 24px rgba(0, 0, 0, .55), 0 1px 3px rgba(0, 0, 0, .4); }
